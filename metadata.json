@@ -1,0 +1,6 @@
+{
+  "name": "CampusPulse AI",
+  "description": "Interactive split-screen campus assistant with instant predefined answers, structured rich cards, topic filtering, and smart keyword matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
